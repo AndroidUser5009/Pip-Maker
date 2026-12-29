@@ -1,0 +1,3 @@
+Fonts are not included: they belong to their owners.
+The app builds and runs without them, using the device font.
+To use fonts you are licensed for, add assets/fonts/ed.ttf, vag.ttf and flexure.ttf.
