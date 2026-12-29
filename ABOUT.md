@@ -1,14 +1,14 @@
 # Pip-Maker
 Fun painting, talking and interactive making app for kids ages 4 to 8, supports Android 4 and up
 
-Version 2.1.3 · © 2026 iloke Games (made-up game developer, not real)
+© 2026 iloke Games (made-up game developer, not real)
 
 ## What kids can do
 - **Make a Pip:** paint a 3D character with colors and gradients, turn a photo into one, or tap for a surprise look.
 - **Talk:** chat with a Pip, clap along, or hear it copy you in a squeaky voice.
 - **Pip House:** decorate a home with fridges, TVs and clocks from different decades, a toy phone and a mailbox.
 - **Games:** Falling Chip, Block Sorting and Copy the Pip.
-- **Dance:** 10 songs with words and dance moves.
+- **Dance:** Fun clssic children's songs with words and dance moves, updated every version release.
 - **Play around:** multitouch painting, and a hard shake makes the Pips tumble.
 
 ## For parents
