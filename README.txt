@@ -1,4 +1,8 @@
-PIP MAKER 2.1.3        (c) 2026 iloke Games
+PIP MAKER 2.1.4        (c) 2026 iloke Games
+Source code: https://github.com/AndroidUser5009/Pip-Maker
+
+NEW IN 2.1.4
+- Credits show the GitHub address.
 
 NEW IN 2.1.3
 - Multitouch painting, house, games and menu.
