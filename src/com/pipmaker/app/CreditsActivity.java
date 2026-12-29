@@ -29,7 +29,7 @@ public class CreditsActivity extends BaseActivity {
         }
         list.addView(Ui.text(this, "Pip Maker " + version, 34, Pen.TITLE));
         list.addView(Ui.text(this, "\u00a9 2026 " + SplashActivity.STUDIO, 22, Pen.ROUND));
-        add(list, "Source code", "You can find the source code on GitHub. (The page is coming soon.)");
+        add(list, "Source code", "You can find the source code on GitHub:\ngithub.com/AndroidUser5009/Pip-Maker");
         add(list, "Icons", "Material Icons by Google, \"round\" style, used under the Apache License, Version 2.0. "
                 + "The shapes were converted to drawing commands for this app.");
         Button license = new Button(this);
