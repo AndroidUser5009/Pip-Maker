@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.pipmaker.app" android:versionCode="7" android:versionName="2.1.4">
+    package="com.pipmaker.app" android:versionCode="10" android:versionName="2.1.7">
     <uses-sdk android:minSdkVersion="14" android:targetSdkVersion="28" />
     <!-- No internet permission on purpose. CALL_PHONE is only for the five grown-up approved contacts. -->
     <uses-permission android:name="android.permission.CALL_PHONE" />
@@ -57,9 +57,13 @@
             android:configChanges="orientation|screenSize|keyboardHidden|keyboard" />
         <activity android:name=".CopyActivity" android:screenOrientation="sensorLandscape"
             android:configChanges="orientation|screenSize|keyboardHidden|keyboard" />
+        <activity android:name=".LettersActivity" android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|screenSize|keyboardHidden|keyboard" />
         <activity android:name=".SongsActivity" android:screenOrientation="sensorLandscape"
             android:configChanges="orientation|screenSize|keyboardHidden|keyboard" />
         <activity android:name=".ParentGuideActivity" android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|screenSize|keyboardHidden|keyboard" />
+        <activity android:name=".TutorialActivity" android:screenOrientation="sensorLandscape"
             android:configChanges="orientation|screenSize|keyboardHidden|keyboard" />
         <receiver android:name=".SmsReceiver" android:permission="android.permission.BROADCAST_SMS">
             <intent-filter><action android:name="android.provider.Telephony.SMS_RECEIVED" /></intent-filter>
